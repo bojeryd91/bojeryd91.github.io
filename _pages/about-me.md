@@ -16,7 +16,7 @@ My free time I spend hiking and cooking. For longer breaks, I go out to Stockhol
 
 &nbsp;  
 
-## Pronounciation guide
+## Pronunciation guide
 My Swedish family name turns out to be difficult to pronounce, so here’s a guide to an English approximation.
 
 **Intermediate level:** Split it up into Boy-ɛ-reed, where ɛ is as in ''sell''.
