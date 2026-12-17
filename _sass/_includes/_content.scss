@@ -342,3 +342,15 @@
 		height: 100%;
 	}
 }
+
+
+
+// - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - Hide on phone
+
+// Used for page headings that repeat the site title shown in the top bar
+// (set `hide_title: phone` in a page's front matter)
+.hide-on-phone {
+	@media only screen and (max-width: $break-tabletl - 1px) {
+		display: none;
+	}
+}

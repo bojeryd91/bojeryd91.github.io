@@ -1,5 +1,6 @@
 ---
 title: Jesper Böjeryd
+hide_title: phone   # the name is already in the top bar on phones
 subtitle: >
   If you wonder about the pronunciation: [Yesper(-day) Bɜ-yɛ-reed]. See <a href="/about-me">About me</a> for more details
 featured_image: /images/headshot1.jpg

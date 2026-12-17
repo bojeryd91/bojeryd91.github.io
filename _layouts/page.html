@@ -6,7 +6,7 @@ layout: default
 
 	<div class="wrap">
 
-		<h1>{{ page.title }}</h1>
+		<h1{% if page.hide_title == "phone" %} class="hide-on-phone"{% endif %}>{{ page.title }}</h1>
 		<p>{{ page.subtitle }}</p>
 
 	</div>
