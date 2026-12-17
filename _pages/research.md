@@ -52,10 +52,10 @@ The Swedish government has over the late 2010s and early 2020s used the bonus-ma
 We study whether housing transactions are an important monetary policy transmission channel. Using Swedish administrative data that combine household registers with universe-level information on housing and car transactions, we document three results. First, contractionary monetary policy shocks reduce both durable expenditure and housing-market activity: a 25 basis point tightening lowers durable spending by about 5% after eight quarters, with cars and home-related goods accounting for the bulk of the durable response, and reduces housing transactions by about 4% within a year. Second, at the household level, housing transactions coincide with large increases in durable spending. Third, a decomposition of aggregate impulse responses implies that the decline in housing transactions accounts for about 10--15% of the total fall in durable expenditure after a monetary tightening. The evidence suggests that housing turnover is a quantitatively meaningful propagation margin within the housing channel of monetary policy.
 
 
-## [Heterogeneous effects of QE on corporate bonds and firm outcomes](http://www.adambaybutt.org/uploads/1/2/4/9/124972193/baybutt_bojeryd-2021-qe_and_firms.pdf), with [Adam Baybutt](http://www.adambaybutt.org/)
+## [Heterogeneous effects of QE on corporate bonds and firm outcomes](https://www.adambaybutt.org/uploads/1/2/4/9/124972193/baybutt_bojeryd-2021-qe_and_firms.pdf), with [Adam Baybutt](https://www.adambaybutt.org/)
 Does lowering corporate bond rates by QE in itself stimulate firm investment and other real outcomes? By an event-time approach with TRACE data, we try to disentangle channels of large-scale asset purchases to the firm side of the U.S. economy.
 
-Link [here](http://www.adambaybutt.org/uploads/1/2/4/9/124972193/baybutt_bojeryd-2021-qe_and_firms.pdf)
+Link [here](https://www.adambaybutt.org/uploads/1/2/4/9/124972193/baybutt_bojeryd-2021-qe_and_firms.pdf)
 
 &nbsp;  
 #  Other
