@@ -7,7 +7,7 @@ featured_image: /images/headshot1.jpg
 ---
 
 
-<img class="on_page_img" src="{{ page.featured_image | relative_url }}">
+<img class="on_page_img" src="{{ page.featured_image | relative_url }}" alt="Portrait of Jesper Böjeryd, smiling, wearing round glasses and a patterned shirt">
   
 I am a postdoc at Stockholm University, Department of Economics, doing research in applied macroeconomics, using administrative household data, methods from applied microeconomics, and structural modeling to study the role of home prices and credit use in household finance, migration, and the macroeconomy.
 

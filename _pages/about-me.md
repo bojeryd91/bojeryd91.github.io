@@ -4,7 +4,7 @@ description: Information about my life outside research and academia
 featured_image: /images/skiing.jpg
 ---
 
-<img class="on_page_img" src="{{ page.featured_image | relative_url }}">
+<img class="on_page_img" src="{{ page.featured_image | relative_url }}" alt="Jesper Böjeryd in sunglasses with a large backpack and ski poles in a snowy birch forest">
 
 I am a postdoc at Stockholm University with a PhD from UCLA. Previously, I was a research assistant at the Swedish House of Finance at Stockholm School of Economics, and the Riksbank (the Swedish Central Bank).
 
