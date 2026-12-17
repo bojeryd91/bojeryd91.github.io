@@ -96,7 +96,7 @@ font_settings:
     line_height: 1.5
   menu:
     small_size: 30
-    medium_size: 30
+    medium_size: 20
     large_size: 20
     weight: 400
     letter_spacing: 0
