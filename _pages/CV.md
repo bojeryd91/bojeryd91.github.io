@@ -27,7 +27,7 @@ The below PDF viewer does not work properly on certain devices and browsers. <a 
   </style>
 
   <iframe
-    src="/misc/CV.pdf?v={{ site.time | date: '%s' }}#toolbar=0&navpanes=0&scrollbar=0&zoom=40"
+    src="/misc/CV.pdf?v={{ site.time | date: '%s' }}#toolbar=0&navpanes=0&scrollbar=0"
     class="cv-iframe"
     frameborder="0"
     allowfullscreen
