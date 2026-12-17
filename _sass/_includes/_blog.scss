@@ -17,27 +17,25 @@
 	}
 
 	@include mq(laptop) {
-		padding: 53px 60px 0;
+		padding: 30px 60px 0;
 	}
 }
 
 .blog-post {
-	margin-top: 40px;
-
-	@include mq(tabletp) {
-		margin-top: 60px;
-	}
+	margin-top: 0;
+	padding: 24px 0;
+	border-bottom: 1px solid darken($background-alt-color, 6%);
 
 	@include mq(tabletl) {
-		margin-top: 80px;
-	}
-
-	@include mq(laptop) {
-		margin-top: 100px;
+		padding: 30px 0;
 	}
 
 	&:first-child {
-		margin-top: 0;
+		padding-top: 0;
+	}
+
+	&:last-child {
+		border-bottom: 0;
 	}
 }
 
@@ -65,19 +63,7 @@
 }
 
 .blog-post__content {
-	margin-top: 20px;
-
-	@include mq(tabletp) {
-		margin-top: 25px;
-	}
-
-	@include mq(tabletl) {
-		margin-top: 30px;
-	}
-
-	@include mq(laptop) {
-		margin-top: 40px;
-	}
+	margin-top: 10px;
 
 	p .button {
 		margin-top: 5px;
