@@ -1,7 +1,7 @@
 ---
 title: 'Superfluous fixed effects'
 date: 2020-05-26 00:00:00
-excerpt: About the overuse of fixed effects and how they can confuse the interpretation of.
+excerpt: About the overuse of fixed effects and how they can confuse the interpretation of results.
 ---
 
 Many times have I seen in seminars tables where researchers list all the robustness checks they've done, adding controls, adding fixed effects, mixing them, and interacting them. The coefficient of importance hopefully remains about the same. But then, again, someone will ask for an additional control to be added.
