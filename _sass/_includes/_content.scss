@@ -354,3 +354,22 @@
 		display: none;
 	}
 }
+
+
+
+// - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - Wide content on phones
+
+// Display equations wider than the screen get their own sideways scroll
+// instead of widening the whole page. MathJax sets an inline min-width on
+// numbered equations, hence the !important.
+.single mjx-container[jax="CHTML"][display="true"] {
+	max-width: 100%;
+	min-width: 0 !important;
+	overflow-x: auto;
+	overflow-y: hidden;
+}
+
+// Let long URLs written out in the text break across lines
+.single p a {
+	overflow-wrap: anywhere;
+}
