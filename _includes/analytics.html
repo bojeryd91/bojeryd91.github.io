@@ -1,8 +1,18 @@
-<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
+<!-- GoatCounter: cookie-free visitor statistics, https://{{ site.goatcounter }}.goatcounter.com -->
+<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', '{{ site.google_analytics }}');
+	// The theme loads pages in place (Ajax), so count those page changes too
+	(function () {
+		var lastPath = location.pathname;
+		window.addEventListener('load', function () {
+			if (!window.jQuery) return;
+			jQuery(document).ajaxComplete(function () {
+				if (location.pathname === lastPath) return;
+				lastPath = location.pathname;
+				if (window.goatcounter && window.goatcounter.count) {
+					window.goatcounter.count({ path: location.pathname });
+				}
+			});
+		});
+	})();
 </script>

@@ -48,6 +48,6 @@ plugins:
 paginate: 6
 paginate_path: "/blog/page:num/"
 
-# Google Analytics
-google_analytics: G-TZRJYW1Z5V
+# GoatCounter visitor statistics (https://jesperbojeryd.goatcounter.com)
+goatcounter: jesperbojeryd
   
