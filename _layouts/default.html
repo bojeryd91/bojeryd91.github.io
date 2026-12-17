@@ -87,6 +87,18 @@
 	{% include footer.html %}
 
 
+	<!-- Let the browser handle PDF and download links itself. The theme loads
+	     internal links in place, which breaks for files that are not pages. -->
+	<script>
+	document.addEventListener('click', function (event) {
+		var link = event.target.closest && event.target.closest('a[href]');
+		if (!link) return;
+		if (link.hasAttribute('download') || /\.pdf($|[?#])/i.test(link.getAttribute('href'))) {
+			event.stopPropagation();
+		}
+	}, true);
+	</script>
+
 	<!-- Javascript Assets -->
 	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
 	<script src="{{ '/js/plugins-min.js' | relative_url }}"></script>
