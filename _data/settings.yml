@@ -84,7 +84,7 @@ font_settings:
   site_title:
     small_size: 25
     medium_size: 30
-    large_size: 38
+    large_size: 30
     weight: 400
     letter_spacing: 0
   site_tagline:
