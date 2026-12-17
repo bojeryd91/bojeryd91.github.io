@@ -89,7 +89,27 @@
 }
 
 .blog-post__title {
-	
+
+	a {
+		color: $text-dark-color;
+		border: 0;
+
+		&:hover {
+			color: $text-light-color;
+		}
+	}
+}
+
+.blog .blog-post__more {
+	font-size: 14px;
+	font-weight: 400;
+	color: $text-light-color;
+	border-bottom: 1px solid rgba($text-light-color, 0.4);
+
+	&:hover {
+		color: $text-light-color;
+		border-bottom-color: $text-light-color;
+	}
 }
 
 .blog-post__subtitle {
